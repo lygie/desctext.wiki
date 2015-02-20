@@ -1,0 +1,2 @@
+
+This coding project was actually fairly easy with not too much coding.  Because the assignment focused on a single bug in the Typo app, the main course of action was to use the railroady gem, described in the introductory video, and observe the structure of the Typo app as a whole.  From them, it was just a matter of finding the attributes associated with categories and articles to notice what was going wrong when we created a new article.  Then everything fell into place pretty quickly.
